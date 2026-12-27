@@ -3,6 +3,7 @@
   --text: #eaf4f6; --soft: #a9c0cc;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 body {
   margin: 0; background: var(--night); color: var(--text);
@@ -114,6 +115,8 @@ th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--l
 .invite input[aria-invalid="true"] { border-color: #ffb4a8; }
 .invite .button { font: inherit; font-weight: 700; border: 0; cursor: pointer; }
 .invite .button:disabled { opacity: .6; cursor: wait; }
+.google { margin-bottom: 1.25rem; }
+.google .or { color: var(--soft); margin: 1rem 0 0; }
 .invite.done label, .invite.done .ask-row { display: none; }
 .invite.done .note { color: var(--text); font-size: 1.15rem; border-left: 3px solid var(--mint); padding-left: 1rem; }
 
