@@ -102,6 +102,21 @@ th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--l
   .live svg { max-height: 20rem; }
 }
 
+.invite { max-width: 34rem; scroll-margin-top: 1.5rem; }
+.invite label { display: block; font-weight: 600; margin-bottom: .5rem; }
+.ask-row { display: flex; flex-wrap: wrap; gap: .75rem; }
+.invite input {
+  font: inherit; color: var(--text); background: var(--panel); border: 1px solid #5d7f97; border-radius: .75rem;
+  padding: .85rem 1rem; flex: 1 1 15rem; min-width: 0;
+}
+.invite input::placeholder { color: #8ba5b4; }
+.invite input:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+.invite input[aria-invalid="true"] { border-color: #ffb4a8; }
+.invite .button { font: inherit; font-weight: 700; border: 0; cursor: pointer; }
+.invite .button:disabled { opacity: .6; cursor: wait; }
+.invite.done label, .invite.done .ask-row { display: none; }
+.invite.done .note { color: var(--text); font-size: 1.15rem; border-left: 3px solid var(--mint); padding-left: 1rem; }
+
 /* The page of a line: one seat for each person that is needed. */
 .line h1 { max-width: 20ch; }
 .count { display: flex; align-items: baseline; gap: .8rem; flex-wrap: wrap; }
