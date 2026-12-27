@@ -39,6 +39,7 @@ section { padding: 3.25rem 0; }
   background: var(--night); border: 3px solid var(--mint);
 }
 .route p, .two p { margin: 0; color: var(--soft); }
+.route p.controls { margin: .9rem 0 .5rem; }
 .two { display: grid; gap: 1rem; }
 .two > div { background: var(--panel); border: 1px solid var(--line); border-radius: 1rem; padding: 1.4rem; }
 details { border-top: 1px solid var(--line); padding: 1rem 0; max-width: 46rem; }
